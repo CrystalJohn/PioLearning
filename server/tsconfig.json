@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "target": "ES2020",
+    "module": "CommonJS", // chạy Express TS đơn giản, ít lỗi.
+    "moduleResolution": "Node", // chạy Express TS đơn giản, ít lỗi.
+
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}
